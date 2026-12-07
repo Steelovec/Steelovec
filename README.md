@@ -8,7 +8,6 @@
 ![Azure](https://custom-icon-badges.demolab.com/badge/Azure-BDE0FE?style=for-the-badge&logo=msazure&logoColor=0078D4)
 ![Python](https://img.shields.io/badge/Python-FDFFB6?style=for-the-badge&logo=python&logoColor=3776AB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-A0C4FF?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Docker](https://img.shields.io/badge/Docker-CDEDF6?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![Git](https://img.shields.io/badge/Git-FFADAD?style=for-the-badge&logo=git&logoColor=F05032)
 ![Linux](https://img.shields.io/badge/Linux-CAFFBF?style=for-the-badge&logo=linux&logoColor=333333)
 
